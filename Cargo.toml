@@ -1,0 +1,28 @@
+[package]
+name = "todo-gpui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui-kit = { version = "1.0.0", default-features = false, features = [
+    "gpui-pre",
+    "component",
+    "assets",
+] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+directories = "6"
+anyhow = "1"
+
+[profile.dev.package]
+gpui = { opt-level = 3 }
+gpui-base = { opt-level = 3 }
+gpui-component = { opt-level = 3 }
+gpui-component-macros = { opt-level = 3 }
+gpui-kit = { opt-level = 3 }
+gpui-kit-assets = { opt-level = 3 }
+gpui_platform = { opt-level = 3 }
+gpui_platform_linux = { opt-level = 3 }
+gpui_renderer_wgpu = { opt-level = 3 }
+cosmic-text = { opt-level = 3 }
+taffy = { opt-level = 3 }
+ttf-parser = { opt-level = 3 }
